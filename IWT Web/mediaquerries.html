@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media only screen and (min-width: 400px) and (max-width: 600px) {
+            body{background-color: rgb(111, 9, 9);}
+            p{font-size: 4vw;}
+            .div1{border: 10px solid rgb(35, 3, 29); 
+                height: 200px;
+                background-image:linear-gradient(red, blue, yellow);}
+        }
+        @media only screen and (min-width: 601px) and (max-width: 800px) {
+            body{background-color: rgb(105, 166, 67);}
+            p{font-size: 8vw;}
+            .div1{border-radius: 50%;
+                border: 10px solid rgb(35, 3, 29); 
+                height: 200px;
+                background-image:radial-gradient(red, blue, yellow);}
+        }
+        @media only screen and (min-width: 801px) and (max-width: 1000px) {
+            body{background-color: rgb(184, 184, 23);}
+            p{font-size: 10vw;}
+            .div1{border-radius: 50%;
+                border: 10px solid rgb(35, 3, 29); 
+                height: 200px;
+                background-image:conic-gradient(red, blue, yellow);}
+        }
+        @media only screen and (min-width: 1000px) {
+            body{background-color: rgb(194, 146, 58);}
+            p{font-size: 15vw;}
+            .div1{border-radius: 50%;
+                border: 10px solid rgb(35, 3, 29); 
+                height: 200px;
+                background-image:linear-gradient(red, blue, yellow);}
+        }
+    </style>
+</head>
+<body>
+    <p> ARSH </p>
+    <div class="div1">
+
+    </div>
+    <picture>
+        <source srcset="chitkara.png" media="(min-width: 400px) and (max-width: 600px)" hieght="200px" width="300px">
+        <source srcset="iwt.png" media="(min-width: 601px) and (max-width: 800px)" height="200px" width="300px">
+        <source srcset="bracelet.png" media="(min-width: 801px) and (max-width: 1000px)" height="200px" width="300px">
+        <img src="placement.png" alt="placement">
+    </picture>
+</body>
+</html>
