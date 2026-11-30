@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Assignment ques 3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Q3. Login Form
+Create a responsive login form using Bootstrap with:
+Requirements:
+Email Address
+Password
+Remember Me checkbox
+Login button
+Forgot Password link
+Align the form in the centre of the webpage using Bootstrap utility classes. -->
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <h2 class="text-center mb-4">LOGIN FORM</h2>
+
+            <label for="email" class="form-label">Email:</label>
+            <input type="email" id="email" class="form-control mb-3">
+
+            <label for="pass" class="form-label">Password:</label>
+            <input type="password" id="pass" class="form-control mb-3">
+
+            <div class="form-check mb-3">
+                <input type="checkbox" id="rem" class="form-check-input">
+                <label for="rem" class="form-check-label">
+                    Remember Me
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Login
+            </button>
+
+            <div class="text-center mt-3">
+                <a href="#">Forgot Password?</a>
+            </div>
+
+        </div>
+    </div>
+</div>
