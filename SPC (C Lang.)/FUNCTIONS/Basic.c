@@ -143,17 +143,15 @@
 //     return 0;
 // }
 // #include <stdio.h>
-// #include <math.h>
 // int sqr(int x) {
-//     return pow(x, 2);
+//     return x * x;
 // }
 // int main() {
-//     printf("SQUARE = %d\n", sqr(6));
+//     sqr(2);
 //     return 0;
 // }
 // #include <stdio.h>
 // void num(int x) {
-//     scanf("%d", &x);
 //     if (x % 2 == 0) {
 //         printf("Even Number\n");
 //     }
@@ -163,21 +161,22 @@
 // }
 // int main() {
 //     int x;
+//     scanf("%d", &x);
 //     num(x);
 //     return 0;
 // }
-#include <stdio.h>
-void maximum(int x, int y) {
-    scanf("%d %d", &x, &y);
-    if (x > y) {
-        printf("GREATEST IS = %d\n", x);
-    }
-    else {
-        printf("GREATEST IS = %d\n", y);
-    }
-}
-int main() {
-    int x, y;
-    maximum(x, y);
-    return 0;
-}
+// #include <stdio.h>
+// void maximum(int x, int y) {
+//     if (x > y) {
+//         printf("GREATEST IS = %d\n", x);
+//     }
+//     else {
+//         printf("GREATEST IS = %d\n", y);
+//     }
+// }
+// int main() {
+//     int x, y;
+//     scanf("%d %d", &x, &y);
+//     maximum(x, y);
+//     return 0;
+// }
