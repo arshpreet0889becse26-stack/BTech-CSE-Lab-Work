@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fc;
+    color: #222;
+}
+
+.profile {
+    width: 70%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000020;
+}
+
+.skills {
+    color: #2563eb;
+    font-size: 23px;
+    text-decoration: underline;
+}
+
+li {
+    font-size: 17px;
+    margin: 8px;
+}
+
+li:hover {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.message {
+    text-align: center;
+    color: #555;
+    font-size: 16px;
+    font-style: italic;
+    letter-spacing: 0.5px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+    font-size: 14px;
+}

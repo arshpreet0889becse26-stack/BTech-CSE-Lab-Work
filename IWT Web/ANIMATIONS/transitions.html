@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            background-color: palevioletred;
+            height: 400px;
+            width: 400px;
+            border: 5px solid rgb(79, 19, 49);
+            transition-property: transform width height;
+            transition-duration: 15s;
+            transition-delay: 2s;
+            transition-timing-function: ease-out;
+            /* transition: width 15s ease-out 2s;......shorthand property transition: property duration function delay */
+        }
+        .parent:hover{
+            width: 800px;
+            height: 800px;
+            transform: rotate(45deg)
+
+        }
+    </style>
+</head>
+<body>
+    <!-- transition-timing-function: ease-in, ease-out, linear (by default), ease, ease-in-out -->
+    <div class="parent">
+        box-1
+    </div>
+</body>
+</html> 
