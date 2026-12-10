@@ -15,7 +15,7 @@ int main() {
     struct structure s[n];
 
     // Input
-    for (int i = 0; i < n; i++) {
+    for (int i = 0; i < n; i++) { 
 
         scanf("%d", &s[i].roll);
         scanf("%s", s[i].name);
