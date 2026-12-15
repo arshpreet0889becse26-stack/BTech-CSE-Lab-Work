@@ -6,7 +6,19 @@ int main() {
         for (j = 1; j <= i; j++) {
             printf("*");
         }
-        for (k = 1; k <= 2 * n - i; k++) {
+        for (k = 1; k <= 2 * (n - i); k++) {
+            printf(" ");
+        }
+        for (j = 1; j <= i; j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+    for (i = n; i >= 1; i--) {
+        for (j = 1; j <= i; j++) {
+            printf("*");
+        }
+        for (k = 1; k <= 2 * (n - i); k++) {
             printf(" ");
         }
         for (j = 1; j <= i; j++) {
@@ -15,4 +27,4 @@ int main() {
         printf("\n");
     }
     return 0;
-}
+} 
