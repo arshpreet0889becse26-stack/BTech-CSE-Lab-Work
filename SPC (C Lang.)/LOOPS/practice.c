@@ -152,3 +152,24 @@
 //     }
 //     return 0;
 // }
+#include <stdio.h>
+int main() {
+    int n, i, last, j;
+    scanf("%d", &n);
+    for (i = 0; i < n; i++) {
+        last = i;
+            if (n - 1 - i > last) {
+                last = n - 1 - i;
+            }
+        for (j = 0; j <= last; j++) {
+            if (j == i || j == n - 1 - i) {
+                printf("*");
+            }
+            else {
+                printf(" ");
+            }
+        }
+        printf("\n");
+    }
+    return 0;
+}
