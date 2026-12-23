@@ -268,30 +268,263 @@
 //     return 0;
 // }
 //QUESTION-11
+// #include <stdio.h>
+// int main() {
+//     int n, i, streak = 0, j, c = 1;
+//     scanf("%d", &n);
+//     int arr[n];
+//     for (i = 0; i < n; i++) {
+//         scanf("%d", &arr[i]);
+//     }
+//     for (i = 0; i < n - 1; i++) {
+//         if (arr[i] < arr[i + 1]) {
+//             c++;
+//         }
+//         else {
+//             if (c > streak) {
+//                 streak = c;
+//             }
+//             c = 1;
+//         }
+//     }
+//     if (c > streak) {
+//         printf("%d\n", c);
+//     }
+//     else {
+//         printf("%d\n", streak);
+//     }
+//     return 0;
+// }
+//QUESTION-12
+// #include <stdio.h>
+// int main() {
+//     int m, n, i, j, k;
+//     scanf("%d %d", &m, &n);
+//     int arr1[m][n];
+//     for (i = 0; i < m; i++) {
+//         for (j = 0; j < n; j++) {
+//             scanf("%d", &arr1[i][j]);
+//         }
+//     }
+//     int a, b;
+//     scanf("%d %d", &a, &b);
+//     int arr2[a][b];
+//     for (i = 0; i < a; i++) {
+//         for (j = 0; j < b; j++) {
+//             scanf("%d", &arr2[i][j]);
+//         }
+//     }
+//     if (n != a) {
+//         printf("The given matrices cannot be multiplied\n");
+//     }
+//     else{
+//         int upd[m][b];
+//         for (i = 0; i < m; i++) {
+//             for (j = 0; j < b; j++) {
+//                 upd[i][j] = 0;
+//                 for (k = 0; k < n; k++) {
+//                     upd[i][j] = upd[i][j] + arr1[i][k] * arr2[k][j];
+//                 }
+//             }
+//         }
+//         for (i = 0; i < m; i++) {
+//             for (j = 0; j < b; j++) {
+//                 printf("%d", upd[i][j]);
+//                 if (j != b - 1) {
+//                     printf(" ");
+//                 }
+//             }
+//             printf("\n");
+//         }
+//     }
+//     return 0;
+// }
+//QUESTION-13
+// #include <stdio.h>
+// int main() {
+//     int m, n, i, j;
+//     scanf("%d %d", &m, &n);
+//     int arr1[m][n];
+//     for (i = 0; i < m; i++) {
+//         for (j = 0; j < n; j++) {
+//             scanf("%d", &arr1[i][j]);
+//         }
+//     }
+//     int a, b;
+//     scanf("%d %d", &a, &b);
+//     int arr2[a][b];
+//     for (i = 0; i < a; i++) {
+//         for (j = 0; j < b; j++) {
+//             scanf("%d", &arr2[i][j]);
+//         }
+//     }
+//     if (m != a && n != b) {
+//         printf("Subtraction of the given matrices are not possible as they dont have the same number of rows and columns\n");
+//     }
+//     else {
+//         int upd[m][n];
+//         for (i = 0; i < m; i++) {
+//             for (j = 0; j < n; j++) {
+//                 upd[i][j] = arr1[i][j] - arr2[i][j];
+//             }
+//         }
+//         for (i = 0; i < m; i++) {
+//             for (j = 0; j < n; j++) {
+//                 printf("%d", upd[i][j]);
+//                 if (j != n - 1) {
+//                     printf(" ");
+//                 }
+//             }
+//             printf("\n");
+//         }
+//     }
+//     return 0;
+// }
+//QUESTION-14
+// #include <stdio.h>
+// int main() {
+//     int m, n, i, j;
+//     scanf("%d %d", &m, &n);
+//     int arr[m][n];
+//     for (i = 0; i < m; i++) {
+//         for (j = 0; j < n; j++) {
+//             scanf("%d", &arr[i][j]);
+//         }
+//     }
+//     int upd[n][m];
+//     for (i = 0; i < n; i++) {
+//         for (j = 0; j < m; j++) {
+//             upd[i][j] = arr[j][i];
+//         }
+//     }
+//     for (i = 0; i < n; i++) {
+//         for (j = 0; j < m; j++) {
+//             printf("%d", upd[i][j]);
+//             if (j != m - 1) {
+//                 printf(" ");
+//             }
+//         }
+//         printf("\n");
+//     }
+//     return 0;
+// }
+//QUESTION-15
+// #include <stdio.h>
+// int main() {
+//     int m, n, i, j;
+//     scanf("%d %d", &m, &n);
+//     if (m == n) {
+//         int arr[m][n];
+//         for (i = 0; i < m; i++) {
+//             for (j = 0; j < n; j++) {
+//                 scanf("%d", &arr[i][j]);
+//             }
+//         }
+//         int sum = 0;
+//         for (i = 0; i < m; i++) {
+//             for (j = n - 1; j >= 0; j--) {
+//                 sum = sum + arr[i][j];
+//             }
+//         }
+//         printf("Sum = %d\n", sum);
+//     }
+//     else {
+//         printf("Number of rows and columns are not equal\n");
+//     }
+//     return 0;
+// }
+//QUESTION-16
+// #include <stdio.h>
+// int main() {
+//     int m, n, i, j;
+//     scanf("%d %d", &m, &n);
+//     if (m == n) {
+//         int arr[m][n];
+//         int sum = 0;
+//         for (i = 0; i < m; i++) {
+//             for (j = 0; j < n; j++) {
+//                 scanf("%d", &arr[i][j]);
+//             }
+//         }
+//         for (i = 0; i < m; i++) {
+//             sum = sum + arr[i][i];
+//         }
+//         printf("Sum = %d\n", sum);
+//     }
+//     else {
+//         printf("Number of rows and columns are not equal for the given matrix\n");
+//     }
+//     return 0;
+// }
+//QUESTION-17
+// #include <stdio.h>
+// int main() {
+//     int m, n, i, j;
+//     scanf("%d %d", &m, &n);
+//     int arr[m][n];
+//     for (i = 0; i < m; i++) {
+//         for (j = 0; j < n; j++) {
+//             scanf("%d", &arr[i][j]);
+//         }
+//     }
+//     printf("Row addition\n");
+//     for (i = 0; i < m; i++) {
+//         int sum1 = 0;
+//         for (j = 0; j < n; j++) {
+//             sum1 = sum1 + arr[i][j];
+//         }
+//         printf("Sum of row %d = %d\n", i + 1, sum1);
+//     }
+//     printf("Column addition\n");
+//     for (j = 0; j < n; j++) {
+//         int sum2 = 0;
+//         for (i = 0; i < m; i++) {
+//             sum2 = sum2 + arr[i][j];
+//         }
+//         printf("Sum of column %d = %d\n", j + 1, sum2);
+//     }
+//     return 0;
+// }
+//QUESTION-18
 #include <stdio.h>
 int main() {
-    int n, i, streak = 0, j, c = 1;
-    scanf("%d", &n);
-    int arr[n];
-    for (i = 0; i < n; i++) {
-        scanf("%d", &arr[i]);
-    }
-    for (i = 0; i < n - 1; i++) {
-        if (arr[i] < arr[i + 1]) {
-            c++;
+    int m, n, a, b, i, j, k;
+    scanf("%d %d", &m, &n);
+    int arr1[m][n];
+    for (i = 0; i < m; i++) {
+        for (j = 0; j < n; j++) {
+            scanf("%d", &arr1[i][j]);
         }
-        else {
-            if (c > streak) {
-                streak = c;
+    }
+    scanf("%d %d", &a, &b);
+    int arr2[a][b];
+    for (i = 0; i < a; i++) {
+        for (j = 0; j < b; j++) {
+            scanf("%d", &arr2[i][j]);
+        }
+    }
+    if (n == a) {
+        int c[m][b];
+        for (i = 0; i < m; i++) {
+            for (j = 0; j < b; j++) {
+                c[i][j] = 0;
+                for (k = 0; k < n; k++) {
+                    c[i][j] = c[i][j] + arr1[i][k] * arr2[k][j];
+                }
             }
-            c = 1;
         }
-    }
-    if (c > streak) {
-        printf("%d\n", c);
+        for (i = 0; i < m; i++) {
+            for (j = 0; j < b; j++) {
+                printf("%d", c[i][j]);
+                if (j != b - 1) {
+                    printf(" ");
+                }
+            } 
+            printf("\n");
+        }
     }
     else {
-        printf("%d\n", streak);
+        printf("Multiplication is not possible\n");
     }
     return 0;
 }
