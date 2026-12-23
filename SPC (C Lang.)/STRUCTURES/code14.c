@@ -23,6 +23,6 @@ int main() {
             high = s[i].marks;
         }
     }
-    printf("%s%d\n %d", s[c].name, s[c].roll, s[c].marks);
+    printf("%s%d\n%d", s[c].name, s[c].roll, s[c].marks);
     return 0;
 }

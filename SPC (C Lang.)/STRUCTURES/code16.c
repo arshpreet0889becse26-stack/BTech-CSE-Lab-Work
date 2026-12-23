@@ -28,9 +28,16 @@ int main() {
                 for (k = j; k < n - 1; k++) {
                     e[k] = e[k + 1];
                 }
+                j--;
+                n--;
             }
         }
     }
-    printf("%s %d %.2f\n", e[1].name, e[1].id, e[1].salary);
+    if (n < 2) {
+        printf("Second highest salary does not exist\n");
+    }
+    else {
+        printf("%s %d %.2f\n", e[1].name, e[1].id, e[1].salary);
+    }
     return 0;
 }

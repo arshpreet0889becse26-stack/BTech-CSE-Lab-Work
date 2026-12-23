@@ -1,29 +1,89 @@
-// Mr. Gopal has to book a flight for his holiday. He prefers to fly cheap. However, if two flights have same price, he prefers one 
-// with shorter flight duration. If two flights have same price and flight duration, he prefers to fly during early hours in a day. 
-// Mr. Gopal needs your help. Given description of his flight options in format 
-// '{flight number} {departure time} {flight duration} {price}', 
-// he wants you to give him three options out of all in decreasing order of his preference.
-
-// Input
-
-// First line of input will contain a positive integer i.e. number of test cases. Each test case will contain multiple lines. 
-// First line will contain a positive integer N i.e. number of flights to choose. Next N lines will contain description of flights 
-// in format '{flight number} {departure time} {flight duration} {price}' . Departure time will be in format 'HH:mm' 
-// where HH is hour in 24 hour clock and mm is minutes. Flight duration will be in minutes.
-// Output
-
-// For each test case, print on a single line flight numbers of top three options for Mr. Gopal in decreasing order of his preference. 
-// The flight numbers should be separated by single space. There should be no space after last flight number on each line.
-// Sample Input
-
-// 1
-// 6
-// F1 07:35 135 300
-// F2 08:30 165 350
-// F3 05:36 195 270
-// F4 18:20 155 350
-// F5 11:35 205 300
-// F6 15:35 215 270
-// Sample Output
-
-// F3 F6 F1
+//QUESTION-1
+// #include <stdio.h>
+// struct Student{
+//     int roll;
+//     char name[50];
+//     int marks[3];
+// };
+// int main() {
+//     int i, sum = 0;
+//     struct Student s;
+//     scanf("%d", &s.roll);
+//     scanf(" %49[^\n]", s.name);
+//     for (i = 0; i < 3; i++) {
+//         scanf("%d", &s.marks[i]);
+//         sum = sum + s.marks[i];
+//     }
+//     float percent = (float)sum / 300.0 * 100.0;
+//     printf("Roll Number: %d\n", s.roll);
+//     printf("Name: %s\n", s.name);
+//     printf("Total Marks: %d\n", sum);
+//     printf("Percentage: %.2f\n", percent);
+//     return 0;
+// }
+//QUESTION-2
+// #include <stdio.h>
+// struct Employee{
+//     int id;
+//     char name[50];
+//     float base;
+// };
+// int main() {
+//     float hra, da, gross;
+//     struct Employee e;
+//     scanf("%d", &e.id);
+//     scanf(" %49[^\n]", e.name);
+//     scanf("%f", &e.base);
+//     hra = 20 * e.base / 100;
+//     da = 10 * e.base / 100;
+//     gross = e.base + hra + da;
+//     printf("Employee ID: %d\n", e.id);
+//     printf("Name: %s\n", e.name);
+//     printf("Basic Salary: %.2f\n", e.base);
+//     printf("HRA: %.2f\n", hra);
+//     printf("DA: %.2f\n", da);
+//     printf("Gross Salary: %.2f\n", gross);
+//     return 0;
+// }
+//QUESTION-3
+#include <stdio.h>
+#include <string.h>
+struct Department{
+    int id;
+    char name[52];
+};
+struct Employee{
+    int id;
+    char name[52];
+    float base;
+    struct Department d;
+};
+int main() {
+    float bonus, gross;
+    struct Employee e;
+    scanf("%d", &e.id);
+    scanf(" %51s", e.name);
+    scanf("%d", &e.d.id);
+    scanf(" %51s", e.d.name);
+    scanf("%f", &e.base);
+    if (e.id <= 0 || e.d.id <= 0 || strlen(e.name) > 50 || strlen(e.d.name) > 50 || e.base <= 0 || e.base > 10000000) {
+        printf("Invalid Input\n");
+    }
+    else {
+            if (e.base >= 50000) {
+            bonus = 15 * e.base / 100;
+        }
+        else {
+            bonus = 10 * e.base / 100;
+        }
+        gross = e.base + bonus;
+        printf("Employee ID: %d\n", e.id);
+        printf("Employee Name: %s\n", e.name);
+        printf("Department ID: %d\n", e.d.id);
+        printf("Department Name: %s\n", e.d.name);
+        printf("Basic Salary: %.2f\n", e.base);
+        printf("Bonus: %.2f\n", bonus);
+        printf("Gross Salary: %.2f\n", gross);
+    }
+    return 0;
+}
